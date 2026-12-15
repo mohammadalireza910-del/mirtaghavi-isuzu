@@ -91,6 +91,20 @@ nav{display:none}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"AutoRepair","name":"تعمیرگاه تخصصی ایسوزو میرتقوی","telephone":"+989126799901","address":{"@type":"PostalAddress","streetAddress":"تهران، کیلومتر ۱۳ بزرگراه آیت‌الله سعیدی، شاطره، خیابان بهاری، پلاک ۱۷","addressCountry":"IR"},"openingHours":"Mo-Su 08:30-18:00","url":"https://example.com/"}
 </script>
+<!-- Google Analytics 4: شناسه اندازه‌گیری را بعد از خرید دامنه با شناسه واقعی (G-...) جایگزین کنید -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-XXXXXXXXXX');
+document.addEventListener('click', function(e){
+  var a = e.target.closest ? e.target.closest('a[href^="tel:"]') : null;
+  if (a && typeof gtag === 'function') { gtag('event', 'click_to_call', {event_label: a.getAttribute('href')}); }
+  var n = e.target.closest ? e.target.closest('a[onclick*="navigate"]') : null;
+  if (n && typeof gtag === 'function') { gtag('event', 'click_navigation'); }
+});
+</script>
 </head>
 <body>
 <header><div class="container nav"><div class="logo">تعمیرگاه ایسوزو میرتقوی</div><nav><a href="#home"> صفحه‌ی اصلی </a><a href="#about"> درباره‌ی ما </a><a href="#services"> خدمات </a><a href="#why-us"> چرا ما </a><a href="#portfolio">نمونه‌کارها</a><a href="#isuzu-history">تاریخچه‌ی ایسوزو</a><a href="#contact">تماس با ما</a></nav><a class="cta-btn" href="tel:+989126799901" style="background:transparent;color:#E87524">📞 09126799901</a><button class="menu-btn" onclick="document.querySelector('.mobile-menu').classList.toggle('active')">☰</button></div><div class="container mobile-menu"><a href="#home"> صفحه‌ی اصلی </a><a href="#about"> درباره‌ی ما </a><a href="#services"> خدمات </a><a href="#why-us"> چرا ما </a><a href="#portfolio">نمونه‌کارها</a><a href="#isuzu-history">تاریخچه‌ی ایسوزو</a><a href="#contact">تماس با ما</a></div></header>

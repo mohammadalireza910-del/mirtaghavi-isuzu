@@ -20,6 +20,20 @@ p{color:var(--muted);margin-bottom:14px}
 a{color:var(--orange)}
 .back{display:inline-block;margin-bottom:20px}
 </style>
+<!-- Google Analytics 4: شناسه اندازه‌گیری را بعد از خرید دامنه با شناسه واقعی (G-...) جایگزین کنید -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-XXXXXXXXXX');
+document.addEventListener('click', function(e){
+  var a = e.target.closest ? e.target.closest('a[href^="tel:"]') : null;
+  if (a && typeof gtag === 'function') { gtag('event', 'click_to_call', {event_label: a.getAttribute('href')}); }
+  var n = e.target.closest ? e.target.closest('a[onclick*="navigate"]') : null;
+  if (n && typeof gtag === 'function') { gtag('event', 'click_navigation'); }
+});
+</script>
 </head>
 <body>
 <a class="back" href="index.html">← بازگشت به صفحه اصلی</a>
